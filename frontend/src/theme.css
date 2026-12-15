@@ -1,0 +1,64 @@
+/* src/theme.css - DO NOT CHANGE THESE VALUES */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  --navy: #0A1931;
+  --royal: #1D4ED8;
+  --gold: #C9A227;
+  --cream: #FAF6EF;
+  --white: #FFFFFF;
+  --text: #0A1931;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  color: var(--navy);
+  margin-top: 0;
+}
+
+a { color: var(--royal); text-decoration: none; }
+a:hover { color: var(--gold); }
+
+button, .btn {
+  background: var(--royal);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover, .btn:hover { background: var(--navy); }
+
+.btn-gold {
+  background: var(--gold);
+  color: var(--navy);
+  font-weight: 600;
+}
+
+input, select, textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  background: white;
+  width: 100%;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(10,25,49,0.08);
+}

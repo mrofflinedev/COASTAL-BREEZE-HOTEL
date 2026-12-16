@@ -1,0 +1,556 @@
+/* frontend/src/pages/public-pages/PublicPages.css */
+
+/* ================= SHARED PAGE CONTAINERS & HEADERS ================= */
+
+.about-page,
+.gallery-page,
+.contact-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto 4rem;
+  padding: 0 1.5rem;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-heading h2 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Shared Sub-Page Header Banner (About, Gallery, Contact) */
+.about-header {
+  text-align: center;
+  padding: 4rem 1.5rem;
+  background-color: var(--navy);
+  color: var(--white);
+  border-radius: 12px;
+  margin-bottom: 3.5rem;
+  border-bottom: 4px solid var(--gold);
+}
+
+.about-header h1 {
+  color: var(--white);
+  font-size: 2.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.about-header p {
+  color: var(--cream);
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* Shared Feature Cards Grid (Home & About) */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-item {
+  padding: 2rem 1.5rem;
+  text-align: center;
+  border-bottom: 3px solid var(--royal);
+}
+
+.feature-item h4 {
+  color: var(--royal);
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+/* Smooth Image Placeholder Background */
+.story-image img,
+.room-card img,
+.gallery-card img {
+  background-color: var(--navy);
+}
+
+/* ================= HOME PAGE STYLES ================= */
+
+.hero-banner {
+  background-color: var(--navy);
+  background-size: cover;
+  background-position: center;
+  color: var(--white);
+  padding: 6rem 1.5rem;
+  text-align: center;
+  border-bottom: 4px solid var(--gold);
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-badge {
+  display: inline-block;
+  background-color: rgba(201, 162, 39, 0.2);
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.hero-content h1 {
+  color: var(--white);
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  color: var(--cream);
+  font-size: 1.15rem;
+  margin-bottom: 2rem;
+}
+
+.hero-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* Quick Availability Bar */
+.availability-wrapper {
+  max-width: 1050px;
+  margin: -2.5rem auto 3.5rem;
+  padding: 0 1.5rem;
+  position: relative;
+  z-index: 10;
+}
+
+.availability-bar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr) auto;
+  gap: 1.25rem;
+  align-items: end;
+  padding: 1.75rem;
+  border-top: 4px solid var(--gold);
+}
+
+.form-group label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy);
+  margin-bottom: 0.4rem;
+}
+
+.search-btn {
+  height: 45px;
+  white-space: nowrap;
+}
+
+/* Featured Rooms Grid */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.room-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.room-details {
+  padding: 1.5rem;
+}
+
+.room-price {
+  display: inline-block;
+  color: var(--royal);
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+}
+
+.room-details h3 {
+  margin-bottom: 0.6rem;
+}
+
+.room-details p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1.25rem;
+}
+
+/* ================= ABOUT PAGE STYLES ================= */
+
+.about-story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+  margin-bottom: 3.5rem;
+}
+
+.story-text h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.story-text p {
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.story-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid var(--gold);
+  box-shadow: 0 4px 12px rgba(10, 25, 49, 0.12);
+}
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.mission-vision .card {
+  padding: 2rem;
+  border-top: 4px solid var(--gold);
+}
+
+.why-choose-us h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* ================= GALLERY PAGE STYLES ================= */
+
+.filter-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.75rem;
+}
+
+.gallery-card {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.gallery-card:hover {
+  transform: translateY(-4px);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-caption {
+  padding: 1.25rem;
+}
+
+.gallery-tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--royal);
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+/* Lightbox Modal */
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 25, 49, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 1000;
+}
+
+.lightbox-content {
+  background: var(--white);
+  border-radius: 12px;
+  max-width: 850px;
+  width: 100%;
+  overflow: hidden;
+  border: 3px solid var(--gold);
+}
+
+.lightbox-content img {
+  width: 100%;
+  max-height: 70vh;
+  object-fit: cover;
+  display: block;
+}
+
+.lightbox-footer {
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lightbox-footer h4 {
+  margin: 0;
+}
+
+/* ================= CONTACT PAGE STYLES ================= */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.contact-info {
+  padding: 2rem;
+  background: var(--navy);
+  color: var(--white);
+  border-top: 4px solid var(--gold);
+}
+
+.contact-info h2,
+.contact-info h4 {
+  color: var(--gold);
+}
+
+.contact-info p {
+  color: var(--cream);
+  line-height: 1.6;
+}
+
+.info-item {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(250, 246, 239, 0.15);
+}
+
+.info-item h4 {
+  margin-bottom: 0.4rem;
+}
+
+.info-item p {
+  margin: 0.2rem 0;
+}
+
+.contact-form-card {
+  padding: 2rem;
+  border-top: 4px solid var(--gold);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.success-banner {
+  background: var(--cream);
+  border-left: 4px solid var(--gold);
+  color: var(--navy);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.25rem;
+}
+
+/* ================= RESPONSIVE BREAKPOINTS ================= */
+
+@media (max-width: 850px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+
+  .availability-bar {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-story,
+  .contact-grid,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+/* ================= NAVBAR & LOGO STYLES ================= */
+
+.public-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.public-main {
+  flex: 1;
+}
+
+.public-navbar {
+  background-color: var(--navy);
+  border-bottom: 3px solid var(--gold);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.brand-logo:hover {
+  color: var(--white);
+}
+
+.brand-logo img {
+  width: 46px;
+  height: 46px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid var(--gold);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  color: var(--white);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--gold);
+}
+
+.nav-links .nav-cta {
+  color: var(--navy);
+  padding: 8px 18px;
+}
+
+.nav-links .nav-cta:hover {
+  color: var(--navy);
+  background: var(--white);
+}
+
+/* ================= FOOTER STYLES ================= */
+
+.public-footer {
+  background-color: var(--navy);
+  color: var(--cream);
+  border-top: 4px solid var(--gold);
+  margin-top: 4rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 2rem;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 2.5rem;
+}
+
+.footer-brand {
+  margin-bottom: 1rem;
+}
+
+.footer-col h4 {
+  color: var(--gold);
+  margin-bottom: 1rem;
+  font-size: 1.15rem;
+}
+
+.footer-col p {
+  color: var(--cream);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0.4rem 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-col ul a {
+  color: var(--cream);
+  font-size: 0.95rem;
+}
+
+.footer-col ul a:hover {
+  color: var(--gold);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding: 1.25rem 1.5rem;
+  border-top: 1px solid rgba(250, 246, 239, 0.15);
+  font-size: 0.85rem;
+  color: var(--cream);
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
